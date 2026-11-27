@@ -1,4 +1,4 @@
-my name is daniel mace
+hi my name is daniel mace(https://danielmace.dev/)!
 
 i am:
   - 18 years old
